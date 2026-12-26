@@ -49,10 +49,11 @@ I'm interested in how systems fail, how to test them responsibly, and how to bui
 
 Outside security, I enjoy photography, music production, and wall climbing. Here are a few photographs I've taken.
 
+
 <p align="center">
-  <img src="assets/photography/photo-1.jpg" alt="Photography by Kariebi Victor - photo 1" width="31%" />
-  &nbsp;
-  <img src="assets/photography/photo-2.jpg" alt="Photography by Kariebi Victor - photo 2" width="31%" />
-  &nbsp;
-  <img src="assets/photography/photo-3.jpg" alt="Photography by Kariebi Victor - photo 3" width="31%" />
+  <img src="assets/photography/tennis.jpg" width="32%" />  &nbsp;
+
+  <img src="assets/photography/friends.jpg" width="32%" />  &nbsp;
+
+  <img src="assets/photography/architecture.jpg" width="32%" />
 </p>
