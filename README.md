@@ -51,9 +51,7 @@ Outside security, I enjoy photography, music production, and wall climbing. Here
 
 
 <p align="center">
-  <img src="assets/photography/tennis.jpg" width="32%" />  &nbsp;
-
-  <img src="assets/photography/friends.jpg" width="32%" />  &nbsp;
-
+  <img src="assets/photography/tennis.jpg" width="32%" />
+  <img src="assets/photography/friends.jpg" width="32%" />
   <img src="assets/photography/architecture.jpg" width="32%" />
 </p>
